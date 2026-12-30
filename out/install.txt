@@ -1,0 +1,6 @@
+== ��目 Wed Dec 30 23:49:46 UTC 2026
+installer: Package name is Kindle Previewer 4.0.6
+installer: Upgrading at base path /Users/runner
+installer: The upgrade was successful.
+終了コード 0
+com.amazon.kpr4

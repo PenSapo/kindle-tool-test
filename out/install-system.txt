@@ -1,0 +1,150 @@
+2026-12-30 23:48:58+00 Ankas-Virtual-Machine softwareupdated[251]: Adding client SUUpdateServiceClient pid=556, uid=501, installAuth=NO rights=(), transactions=0 (/System/Library/PrivateFrameworks/SoftwareUpdate.framework/Versions/A/Resources/SoftwareUpdateNotificationManager.app/Contents/MacOS/SoftwareUpdateNotificationManager)
+2026-12-30 23:48:58+00 Ankas-Virtual-Machine softwareupdated[251]: SUOSUMobileSoftwareUpdateController: Updating additionalUpdateMetricEventFields: {
+	    autoUpdate = false;
+	    buddy = false;
+	    commandLine = false;
+	    installTonight = false;
+	    mdm = false;
+	    notification = true;
+	    settings = false;
+	}
+2026-12-30 23:48:58+00 Ankas-Virtual-Machine softwareupdated[251]: SUOSUMobileSoftwareUpdateController: Starting scan with options: Background=1, MDMInitiated=0, BuddyInitiated=0, requestedPMV=(null))
+2026-12-30 23:48:58+00 Ankas-Virtual-Machine softwareupdated[251]: SUOSUMobileSoftwareUpdateController: Set bridgeOS catalog override to catalogURL default
+2026-12-30 23:48:58+00 Ankas-Virtual-Machine softwareupdated[251]: SUOSUMobileSoftwareUpdateController: Setting requestedPMV to nil
+2026-12-30 23:49:00+00 Ankas-Virtual-Machine softwareupdated[251]: MiniSoftwareUpdate: using pinning policy for swscan.apple.com: MacSoftwareUpdate (included with OS)
+2026-12-30 23:49:00+00 Ankas-Virtual-Machine softwareupdated[251]: MiniSoftwareUpdate: using pinning policy for swdist.apple.com: MacSoftwareUpdate (included with OS)
+2026-12-30 23:49:10+00 Mac-1798674546285 installd[750]: installd: Starting
+2026-12-30 23:49:10+00 Mac-1798674546285 installd[750]: installd: uid=0, euid=0
+2026-12-30 23:49:10+00 Mac-1798674546285 system_installd[751]: installd: Starting
+2026-12-30 23:49:10+00 Mac-1798674546285 system_installd[751]: installd: uid=0, euid=0
+2026-12-30 23:49:46+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Architecture Translation: Distribution failed architecture check and is about to be re-executed as Intel.
+2026-12-30 23:49:46+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Architecture Translation: Process is about to get executed as Intel.
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Product archive /Users/runner/作業 フォルダ/確認用/tools/kindle-previewer/KindlePreviewer4.pkg trustLevel=350
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: External component packages (1) trustLevel=350
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: -[IFDInstallController(Private) _buildInstallPlanReturningError:]: location = file://localhost
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: -[IFDInstallController(Private) _buildInstallPlanReturningError:]: file://localhost/Users/runner/%E4%BD%9C%E6%A5%AD%20%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80/%E7%A2%BA%E8%AA%8D%E7%94%A8/tools/kindle-previewer/KindlePreviewer4.pkg#component.pkg
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Set authorization level to none for session
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Authorization is being checked, waiting until authorization arrives.
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Packages have been authorized for installation.
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Will use PK session
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Using authorization level of none for IFPKInstallElement
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: PackageKit: Bypassing the enforcement checker since the destination is read/write
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Install request is requesting Rosetta translation.
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Starting installation:
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Configuring volume "Macintosh HD"
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Preparing disk for local booted install.
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Free space on "Macintosh HD": 45.61 GB (45606608896 bytes).
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Create temporary directory "/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T//Install.1357XKUO9h"
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: IFPKInstallElement (1 packages)
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Current Path: /usr/sbin/installer
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Current Path: /bin/bash
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Current Path: /bin/bash
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Current Path: /Users/runner/actions-runner/cached/bin/Runner.Worker
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Current Path: /Users/runner/actions-runner/cached/bin/Runner.Listener
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Current Path: /opt/hca/hosted-compute-agent
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Current Path: /bin/bash
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: installd: Starting
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: installd: uid=501, euid=501
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: Adding client PKInstallDaemonClient pid=1357, uid=501 (/usr/sbin/installer)
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: PackageKit: Enqueuing install with framework-specified quality of service (utility)
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: Set reponsibility for install to 983
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: Hosted team responsibility for install set to team:(94KV3E626L)
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: ----- Begin install -----
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: request=PKInstallRequest <1 packages, destination=/Users/runner>
+2026-12-30 23:49:55+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: packages=(
+	    "PKLeopardPackage <id=com.amazon.kpr4, version=4.0.6, url=file:///Users/runner/%E4%BD%9C%E6%A5%AD%20%E3%83%95%E3%82%A9%E3%83%AB%E3%82%BF%E3%82%99/%E7%A2%BA%E8%AA%8D%E7%94%A8/tools/kindle-previewer/KindlePreviewer4.pkg#component.pkg>"
+	)
+2026-12-30 23:49:56+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: Extracting file:///Users/runner/%E4%BD%9C%E6%A5%AD%20%E3%83%95%E3%82%A9%E3%83%AB%E3%82%BF%E3%82%99/%E7%A2%BA%E8%AA%8D%E7%94%A8/tools/kindle-previewer/KindlePreviewer4.pkg#component.pkg (destination=/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/A23DBF9E-8523-405E-AD88-A9A43F4A7525.activeSandbox/Root, uid=501)
+2026-12-30 23:50:00+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: Moving directory /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/A23DBF9E-8523-405E-AD88-A9A43F4A7525.activeSandbox/Root/etc to /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/A23DBF9E-8523-405E-AD88-A9A43F4A7525.activeSandbox/Root/private/etc in sandbox to account for symlink
+2026-12-30 23:50:00+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: prevent user idle system sleep
+2026-12-30 23:50:00+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: suspending backupd
+2026-12-30 23:50:00+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: Using trashcan path /var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/PKInstallSandboxTrash/A23DBF9E-8523-405E-AD88-A9A43F4A7525.sandboxTrash for sandbox /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/A23DBF9E-8523-405E-AD88-A9A43F4A7525.activeSandbox
+2026-12-30 23:50:00+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: Shoving /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/A23DBF9E-8523-405E-AD88-A9A43F4A7525.activeSandbox/Root (3 items) to /Users/runner
+2026-12-30 23:50:00+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: Parent bundle com.amazon.kpr4 will be atomically shoved.
+2026-12-30 23:50:00+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit (package_script_service): Preparing to execute script "./postinstall" in /private/tmp/PKInstallSandbox.ZhhX4g/Scripts/com.amazon.kpr4.JwRGlo
+2026-12-30 23:50:00+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA package_script_service[1536]: PackageKit: Preparing to execute script "postinstall" in /tmp/PKInstallSandbox.ZhhX4g/Scripts/com.amazon.kpr4.JwRGlo
+2026-12-30 23:50:00+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA package_script_service[1536]: Set responsibility to pid: 983, responsible_path: /opt/hca/hosted-compute-agent
+2026-12-30 23:50:00+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA package_script_service[1536]: Hosted team responsibility for script set to team:(94KV3E626L)
+2026-12-30 23:50:00+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA package_script_service[1536]: Preparing to execute with Rosetta Intel Translation: '/tmp/PKInstallSandbox.ZhhX4g/Scripts/com.amazon.kpr4.JwRGlo/postinstall'
+2026-12-30 23:50:00+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA package_script_service[1536]: PackageKit: Executing script "postinstall" in /tmp/PKInstallSandbox.ZhhX4g/Scripts/com.amazon.kpr4.JwRGlo
+2026-12-30 23:50:01+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA package_script_service[1536]: ./postinstall: [Kindle Previewer 4] postinstall complete
+2026-12-30 23:50:01+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA package_script_service[1536]: PackageKit: Hosted team responsible for script has been cleared.
+2026-12-30 23:50:01+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA package_script_service[1536]: Responsibility set back to self.
+2026-12-30 23:50:01+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: Writing receipt for com.amazon.kpr4 to /Users/runner
+2026-12-30 23:50:01+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Frameworks/hermes.framework/Versions/0/hermes
+2026-12-30 23:50:02+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Frameworks/libJavaScriptCoreKRF.dylib
+2026-12-30 23:50:04+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Frameworks/libWebCoreKRF.dylib
+2026-12-30 23:50:04+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Frameworks/libWebCoreViewer.dylib
+2026-12-30 23:50:05+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Frameworks/libkindlepdf-shared.dylib
+2026-12-30 23:50:06+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/MacOS/Kindle Previewer 4
+2026-12-30 23:50:06+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/MacOS/Server_KRF4
+2026-12-30 23:50:06+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/FontValidator
+2026-12-30 23:50:09+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/KindleImageProcessor
+2026-12-30 23:50:09+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/Mobi8LocationDumper
+2026-12-30 23:50:09+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/MobiContentDumper
+2026-12-30 23:50:10+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/htmlcleanerapp
+2026-12-30 23:50:11+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/kindlegen
+2026-12-30 23:50:14+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/phantomjs
+2026-12-30 23:50:15+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/striptool
+2026-12-30 23:50:15+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/Frameworks/libz.1.dylib
+2026-12-30 23:50:15+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jaotc
+2026-12-30 23:50:15+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jar
+2026-12-30 23:50:15+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jarsigner
+2026-12-30 23:50:16+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/java
+2026-12-30 23:50:16+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/javac
+2026-12-30 23:50:16+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/javadoc
+2026-12-30 23:50:16+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/javap
+2026-12-30 23:50:16+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jcmd
+2026-12-30 23:50:16+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jconsole
+2026-12-30 23:50:16+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jdb
+2026-12-30 23:50:16+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jdeprscan
+2026-12-30 23:50:17+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jdeps
+2026-12-30 23:50:17+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jhsdb
+2026-12-30 23:50:17+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jimage
+2026-12-30 23:50:17+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jinfo
+2026-12-30 23:50:17+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jjs
+2026-12-30 23:50:17+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jlink
+2026-12-30 23:50:17+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jmap
+2026-12-30 23:50:17+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jmod
+2026-12-30 23:50:18+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jps
+2026-12-30 23:50:18+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jrunscript
+2026-12-30 23:50:18+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jshell
+2026-12-30 23:50:18+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jstack
+2026-12-30 23:50:18+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jstat
+2026-12-30 23:50:18+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jstatd
+2026-12-30 23:50:18+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/keytool
+2026-12-30 23:50:18+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/pack200
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/rmic
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/rmid
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/rmiregistry
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/serialver
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/unpack200
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/lib/jspawnhelper
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/lib/libBoo.dylib
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: Translated 50 binaries.
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: Touched bundle /Users/runner/Applications/Kindle Previewer 4.app
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: Installed "Kindle Previewer 4.0.6" ()
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: Successfully wrote install history to /Library/Receipts/InstallHistory.plist
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: releasing backupd
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: allow user idle system sleep
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: ----- End install -----
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: 24.1s elapsed install time
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: Cleared responsibility for install from 1357.
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: Hosted team responsible for install has been cleared.
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: PackageKit: Registered bundle file:///Users/runner/Applications/Kindle%20Previewer%204.app/ for uid 501
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installd[1394]: PackageKit: Removing client PKInstallDaemonClient pid=1357, uid=501 (/usr/sbin/installer)
+2026-12-30 23:50:19+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: PackageKit: Bypassing the enforcement checker since the destination is read/write
+2026-12-30 23:50:20+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Running install actions
+2026-12-30 23:50:20+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Removing temporary directory "/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T//Install.1357XKUO9h"
+2026-12-30 23:50:20+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Finalize disk "Macintosh HD"
+2026-12-30 23:50:20+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: Notifying system of updated components
+2026-12-30 23:50:20+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: 
+2026-12-30 23:50:20+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: **** Summary Information ****
+2026-12-30 23:50:20+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]:   Operation      Elapsed time
+2026-12-30 23:50:20+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: -----------------------------
+2026-12-30 23:50:20+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]:        disk      0.01 seconds
+2026-12-30 23:50:20+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]:      script      0.00 seconds
+2026-12-30 23:50:20+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]:        zero      0.01 seconds
+2026-12-30 23:50:20+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]:     install      24.62 seconds
+2026-12-30 23:50:20+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]:     -total-      24.64 seconds
+2026-12-30 23:50:20+00 sat12-dp154-9cb5de51-adcd-424e-a3a6-251786470794-A622477E69CA installer[1357]: 
