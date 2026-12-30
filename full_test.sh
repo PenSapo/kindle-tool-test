@@ -29,7 +29,7 @@ if [ -n "$MAC" ]; then
   pkgutil --check-signature "$K/KindlePreviewer4.pkg" > "$OUT/signature.txt" 2>&1; ok "署名の確認" $?
   pkgutil --expand "$K/KindlePreviewer4.pkg" "$K/規約"; ok "規約の取り出し" $?
   find "$K/規約" -iname '*EULA*' | tee "$OUT/eula-path.txt"
-  E=$(find "$K/規約" -name EULA.html | head -1); [ -s "$E" ]; ok "規約のファイル" $?
+  E="$K/規約/Resources/ja.lproj/EULA.html"; [ -s "$E" ]; ok "規約のファイル" $?
   textutil -convert txt -stdout "$E" > "$OUT/eula.txt"; ok "規約の文章の読み取り" $?
   open "$E"; ok "規約の表示" $?
   id -u >> "$OUT/result.txt"
