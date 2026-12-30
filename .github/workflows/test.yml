@@ -1,0 +1,41 @@
+name: test
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-15, macos-15-intel]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kindle Previewer (Windows)
+        if: runner.os == 'Windows'
+        continue-on-error: true
+        shell: pwsh
+        run: ./kp_win.ps1
+      - name: Kindle Previewer (Mac)
+        if: runner.os == 'macOS'
+        continue-on-error: true
+        run: bash kp_mac.sh
+      - name: Other tools
+        continue-on-error: true
+        shell: bash
+        run: bash tools.sh
+      - name: Save results
+        if: always()
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan "result-${{ matrix.os }}"
+          git rm -rf --cached . -q
+          find out -size +20M -exec sh -c 'echo "$1" >> out/skipped.txt; mv "$1" "$RUNNER_TEMP/"' _ {} \;
+          git add -f out
+          git commit -qm "result ${{ github.run_number }}"
+          git push -f origin "result-${{ matrix.os }}"
