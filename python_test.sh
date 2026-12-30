@@ -1,21 +1,34 @@
 #!/usr/bin/env bash
-# 管理者の許可を使用せず、作業フォルダの中だけにPythonを用意して動作を確認する
-OUT="$PWD/out"; mkdir -p "$OUT" tools/python; cd tools/python || exit 1
-r(){ echo "$*" | tee -a "$OUT/result.txt"; }
-r "$(uname -s) $(uname -m)"
+# 管理者の許可を使用せず、決めた場所にツールを用意して動作を確認する
+R="$PWD"; OUT="$R/out"; mkdir -p "$OUT" tools/{python,pandoc,java,epubcheck,node}
+ok(){ if [ "$2" = 0 ]; then echo "成功 $1"; else echo "失敗 $1 ($2)"; fi | tee -a "$OUT/result.txt"; }
 case "$(uname -s)-$(uname -m)" in
-  Darwin-arm64) A=aarch64-apple-darwin;; Darwin-*) A=x86_64-apple-darwin;; *) A=x86_64-pc-windows-msvc;;
+  Darwin-arm64) Y=aarch64-apple-darwin; P=arm64-macOS.zip; J=aarch64_mac_hotspot_21.0.13.1_2.tar.gz; N=darwin-arm64.tar.gz;;
+  Darwin-*) Y=x86_64-apple-darwin; P=x86_64-macOS.zip; J=x64_mac_hotspot_21.0.13.1_2.tar.gz; N=darwin-x64.tar.gz;;
+  *) Y=x86_64-pc-windows-msvc; P=windows-x86_64.zip; J=x64_windows_hotspot_21.0.13.1_2.zip; N=win-x64.zip;;
 esac
-U=https://github.com/astral-sh/python-build-standalone/releases/download/20261215
-curl -fsSL --retry 3 -o py.tar.gz "$U/cpython-3.13.18%2B20261215-$A-install_only_stripped.tar.gz"; r "ダウンロード 終了コード $?"
-if [ -f "$SYSTEMROOT/System32/tar.exe" ]; then "$SYSTEMROOT/System32/tar.exe" -xf py.tar.gz; else tar xzf py.tar.gz; fi; r "展開 終了コード $?"
-PY=python/bin/python3; [ -f python/python.exe ] && PY=python/python.exe
-r "$("$PY" --version 2>&1)"
-cat > t.py <<'P'
-import argparse, pathlib, re, shutil, subprocess, sys, tempfile
-sys.stdout.reconfigure(encoding="utf-8")
-p = pathlib.Path("日本語 の名前.txt"); p.write_text("縦書きの本", encoding="utf-8")
-print("動作", p.read_text(encoding="utf-8"), subprocess.run([sys.executable, "--version"], capture_output=True, text=True).stdout.strip())
-P
-r "$("$PY" t.py 2>&1)"; r "実行 終了コード $?"
+TAR=tar; [ -n "$SYSTEMROOT" ] && TAR="$SYSTEMROOT/System32/tar.exe"
+g(){ curl -fsSL --retry 3 -o "tools/$1/dl" "$2" && "$TAR" -xf "tools/$1/dl" -C "tools/$1"; ok "$1 の用意" $?; }
+g python "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18%2B20261215-$Y-install_only_stripped.tar.gz"
+g pandoc "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-$P"
+g java "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_$J"
+g epubcheck https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip
+NF=$(curl -fsSL https://nodejs.org/dist/latest-v24.x/SHASUMS256.txt | awk '{print $2}' | grep -- "-$N\$")
+g node "https://nodejs.org/dist/latest-v24.x/$NF"
+first(){ for x in "$@"; do [ -f "$x" ] && { echo "$R/$x"; return; }; done; }
+PY=$(first tools/python/python/python.exe tools/python/python/bin/python3)
+PAN=$(first tools/pandoc/*/pandoc.exe tools/pandoc/*/bin/pandoc)
+JAVA=$(first tools/java/*/bin/java.exe tools/java/*/bin/java tools/java/*/Contents/Home/bin/java)
+JAR=$(first tools/epubcheck/*/epubcheck.jar)
+NODE=$(first tools/node/*/node.exe tools/node/*/bin/node)
+export PATH="$(dirname "$NODE"):$PATH"
+"$PY" --version; ok "Pythonの起動" $?
+"$PAN" --version >/dev/null; ok "Pandocの起動" $?
+"$JAVA" -version; ok "Javaの起動" $?
+"$JAVA" -jar "$JAR" --version; ok "EPUBCheckの起動" $?
+"$NODE" --version; ok "Node.jsの起動" $?
+npm install --prefix tools/npm textlint textlint-rule-max-ten textlint-rule-sentence-length textlint-rule-ja-no-redundant-expression textlint-rule-prh > "$OUT/npm.txt" 2>&1; ok "textlintの用意" $?
+"$NODE" tools/npm/node_modules/textlint/bin/textlint.js --version; ok "textlintの起動" $?
+"$PAN" sample/book.md -o "$OUT/book.epub" --toc --split-level=1; ok "本のファイルの作成" $?
+"$JAVA" -jar "$JAR" "$OUT/book.epub" > "$OUT/epubcheck.txt" 2>&1; ok "本のファイルの検査" $?
 exit 0
