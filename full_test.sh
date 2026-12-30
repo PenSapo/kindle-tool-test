@@ -34,12 +34,15 @@ if [ -n "$MAC" ]; then
   open "$E"; ok "規約の表示" $?
   id -u >> "$OUT/result.txt"
   for n in 1 2 3; do
-    echo "== $n回目 $(date)" >> "$OUT/install.txt"
+    echo "== ${n}回目 $(date)" >> "$OUT/install.txt"
     installer -pkg "$K/KindlePreviewer4.pkg" -target CurrentUserHomeDirectory >> "$OUT/install.txt" 2>&1 < /dev/null; R=$?
     echo "終了コード $R" >> "$OUT/install.txt"; [ $R = 0 ] && break
+    # 常駐プログラムを読み込み直す（Macの再起動と同じ状態にする）
+    P=$(ls /System/Library/LaunchDaemons/com.apple.oahd.plist /Library/Apple/System/Library/LaunchDaemons/com.apple.oahd.plist 2>/dev/null | head -1)
+    sudo launchctl bootstrap system "$P" >> "$OUT/install.txt" 2>&1; echo "読み込み $P $?" >> "$OUT/install.txt"
     sleep 5
   done
-  ok "Kindle Previewerのインストール（$n回目）" $R
+  ok "Kindle Previewerのインストール（${n}回目）" $R
   tail -150 /var/log/install.log > "$OUT/install-system.txt"
   codesign --verify --deep "$HOME/Applications/Kindle Previewer 4.app" >> "$OUT/install.txt" 2>&1; ok "アプリの署名" $?
   pkgutil --volume "$HOME" --pkgs >> "$OUT/install.txt" 2>&1

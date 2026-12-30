@@ -10,7 +10,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [macos-15]
-        rosetta: [none, ready]
+        rosetta: [kill, bootout]
         try: [1, 2]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
@@ -20,7 +20,7 @@ jobs:
         continue-on-error: true
         shell: bash
         run: |
-          if [ "${{ matrix.rosetta }}" = none ]; then bash rosetta_test.sh || true; fi
+          bash rosetta_test.sh ${{ matrix.rosetta }} || true
           bash full_test.sh
       - name: Save results
         if: always()
