@@ -1,0 +1,3 @@
+installer: Package name is Kindle Previewer 4.0.6
+installer: Upgrading at base path /Users/runner
+installer: The upgrade failed. (The Installer encountered an error that caused the installation to fail. Contact the software manufacturer for assistance. An error occurred while registering applications with the system.)
