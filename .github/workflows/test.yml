@@ -9,7 +9,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-15, macos-14, macos-26]
+        os: [macos-15]
+        rosetta: [none, ready]
+        try: [1, 2]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     steps:
@@ -18,7 +20,7 @@ jobs:
         continue-on-error: true
         shell: bash
         run: |
-          bash rosetta_test.sh || true
+          if [ "${{ matrix.rosetta }}" = none ]; then bash rosetta_test.sh || true; fi
           bash full_test.sh
       - name: Save results
         if: always()
@@ -26,9 +28,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout --orphan "result-${{ matrix.os }}"
+          git checkout --orphan "result-${{ matrix.os }}-${{ matrix.rosetta }}-${{ matrix.try }}"
           git rm -rf --cached . -q
           find out -size +20M -exec sh -c 'echo "$1" >> out/skipped.txt; mv "$1" "$RUNNER_TEMP/"' _ {} \;
           git add -f out
           git commit -qm "result ${{ github.run_number }}"
-          git push -f origin "result-${{ matrix.os }}"
+          git push -f origin "result-${{ matrix.os }}-${{ matrix.rosetta }}-${{ matrix.try }}"

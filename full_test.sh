@@ -33,7 +33,16 @@ if [ -n "$MAC" ]; then
   textutil -convert txt -stdout "$E" > "$OUT/eula.txt"; ok "規約の文章の読み取り" $?
   open "$E"; ok "規約の表示" $?
   id -u >> "$OUT/result.txt"
-  installer -pkg "$K/KindlePreviewer4.pkg" -target CurrentUserHomeDirectory > "$OUT/install.txt" 2>&1 < /dev/null; ok "Kindle Previewerのインストール" $?
+  for n in 1 2 3; do
+    echo "== $n回目 $(date)" >> "$OUT/install.txt"
+    installer -pkg "$K/KindlePreviewer4.pkg" -target CurrentUserHomeDirectory >> "$OUT/install.txt" 2>&1 < /dev/null; R=$?
+    echo "終了コード $R" >> "$OUT/install.txt"; [ $R = 0 ] && break
+    sleep 5
+  done
+  ok "Kindle Previewerのインストール（$n回目）" $R
+  tail -150 /var/log/install.log > "$OUT/install-system.txt"
+  codesign --verify --deep "$HOME/Applications/Kindle Previewer 4.app" >> "$OUT/install.txt" 2>&1; ok "アプリの署名" $?
+  pkgutil --volume "$HOME" --pkgs >> "$OUT/install.txt" 2>&1
   APP="$HOME/Applications/Kindle Previewer 4.app"; KP="$APP/Contents/MacOS/KindlePreviewer4CLI"
   find "$APP" -type f -print0 | xargs -0 file | grep 'Mach-O' | grep -v 'for architecture' > "$OUT/macho.txt"
   echo "実行ファイル $(wc -l < "$OUT/macho.txt")" >> "$OUT/result.txt"
