@@ -14,10 +14,10 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
-      - name: Other tools
+      - name: Full test
         continue-on-error: true
         shell: bash
-        run: bash python_test.sh
+        run: bash full_test.sh
       - name: Save results
         if: always()
         shell: bash
