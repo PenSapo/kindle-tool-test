@@ -17,7 +17,9 @@ jobs:
       - name: Full test
         continue-on-error: true
         shell: bash
-        run: bash full_test.sh
+        run: |
+          bash rosetta_test.sh || true
+          bash full_test.sh
       - name: Save results
         if: always()
         shell: bash

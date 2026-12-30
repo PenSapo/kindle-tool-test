@@ -6,8 +6,8 @@ def find(*patterns):
         hits = sorted(root.glob(p))
         if hits: return str(hits[-1])
     sys.exit(f"失敗 見つからない {patterns}")
-def run(name, command):
-    r = subprocess.run(command, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=900)
+def run(name, command, cwd=None):
+    r = subprocess.run(command, cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=900)
     (out / f"{name}.txt").write_text(r.stdout + r.stderr, encoding="utf-8")
     print(("成功 " if r.returncode == 0 else f"失敗 ({r.returncode}) ") + name, flush=True)
 work = root / "tools/動作確認"; sample = work / "見本"; sample.mkdir(parents=True, exist_ok=True)
@@ -16,7 +16,11 @@ md = sample / "第1章.md"; md.write_text("# 第1章 確認\n\nこれは動作�
 (sample / "meta.yaml").write_text("---\ntitle: 動作確認\nauthor: 確認\nlang: ja\npage-progression-direction: rtl\n---\n", encoding="utf-8")
 epub = sample / "見本.epub"
 run("見本の作成", [find("tools/pandoc/*/pandoc.exe", "tools/pandoc/*/bin/pandoc"), str(md), "-t", "epub3", "--metadata-file", str(sample / "meta.yaml"), "--css", str(sample / "book.css"), "--toc", "--split-level=1", "-o", str(epub)])
-run("見本の検査", [find("tools/java/*/bin/java.exe", "tools/java/*/bin/java", "tools/java/*/Contents/Home/bin/java"), "-Dfile.encoding=UTF-8", "-jar", find("tools/epubcheck/*/epubcheck.jar"), str(epub)])
+jar = pathlib.Path(find("tools/epubcheck/*/epubcheck.jar"))
+shutil.copyfile(epub, jar.parent / "check.epub")
+java = find("tools/java/*/bin/java.exe", "tools/java/*/bin/java", "tools/java/*/Contents/Home/bin/java")
+run("EPUBCheckの起動", [java, "-jar", jar.name, "--version"], jar.parent)
+run("見本の検査", [java, "-Dfile.encoding=UTF-8", "-jar", jar.name, "check.epub"], jar.parent)
 cfg = work / "textlintrc.json"; (work / "prh.yml").write_text("version: 1\nrules:\n  - expected: 確認\n    pattern: 確かめ\n", encoding="utf-8")
 cfg.write_text(json.dumps({"rules": {"max-ten": {"max": 2}, "sentence-length": {"max": 80}, "ja-no-redundant-expression": True, "prh": {"rulePaths": ["./prh.yml"]}}}), encoding="utf-8")
 run("文章の検査", [find("tools/node/*/node.exe", "tools/node/*/bin/node"), str(root / "tools/npm/node_modules/textlint/bin/textlint.js"), "--config", str(cfg), "--rules-base-directory", str(root / "tools/npm/node_modules"), str(md)])
