@@ -1,0 +1,20 @@
+MINGW64_NT-10.0-26100 x86_64
+成功 python の用意
+成功 pandoc の用意
+成功 java の用意
+成功 epubcheck の用意
+成功 node の用意
+成功 textlintの用意
+成功 Kindle Previewerのダウンロード
+成功 Kindle Previewerのインストール
+成功 Kindle Previewerの起動するファイル
+成功 見本の作成
+成功 EPUBCheckの起動
+成功 見本の検査
+成功 文章の検査
+成功 Kindle用の変換
+成功 変換後のファイル
+  Summary_Log.csv 539
+  KPF\見本_epub.kpf 11625
+  Logs\見本_epub_log.csv 551
+  Logs\見本_epub_QualityReport.csv 92
