@@ -17,9 +17,11 @@ which kindlepreviewer4 kpr4 >> "$OUT/result.txt" 2>&1; ls -la /usr/local/bin 2>/
 /usr/bin/pgrep oahd >/dev/null && r "Rosettaあり" || r "Rosettaなし"
 CLI="$APP/Contents/MacOS/KindlePreviewer4CLI"
 for b in yoko tate; do
+  mkdir -p "$OUT/convert-$b"
   perl -e 'alarm 400; exec @ARGV' "$CLI" "$PWD/sample/$b.epub" --convert --log --qualitychecks --locale ja --output "$OUT/convert-$b" > "$OUT/convert-$b.txt" 2>&1; r "$b 変換 終了コード $?"
 done
 for b in yoko tate; do
+  pkill -x "Kindle Previewer 4" && r "$b の前に終了" ; sleep 5
   "$CLI" "$PWD/sample/$b.epub" --showpreview --locale ja > "$OUT/show-$b.txt" 2>&1 &
   for i in 1 2 3 4; do sleep 25; screencapture -x "$OUT/screen-$b-$i.png"; done
 done

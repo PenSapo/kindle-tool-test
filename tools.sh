@@ -8,7 +8,7 @@ case "$(uname -s)-$(uname -m)" in
   *) P=windows-x86_64.zip; J=OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.zip; N=win-x64.zip;;
 esac
 get(){ curl -fsSL --retry 3 -o "$1" "$2"; }
-ex(){ case "$1" in *.zip) unzip -q -o "$1";; *) tar xzf "$1";; esac; }
+ex(){ case "$1" in *.zip) if command -v unzip >/dev/null; then unzip -q -o "$1"; else "$SYSTEMROOT/System32/tar.exe" -xf "$1"; fi;; *) tar xzf "$1";; esac; }
 get "pandoc-$P" "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-$P" && ex "pandoc-$P"; ok "Pandocの用意" $?
 get "$J" "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/$J" && ex "$J"; ok "Javaの用意" $?
 get ec.zip "https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip" && ex ec.zip; ok "EPUBCheckの用意" $?
