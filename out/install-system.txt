@@ -1,0 +1,150 @@
+2026-12-30 23:50:17+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: Hosted team responsibility for script set to team:(94KV3E626L)
+2026-12-30 23:50:17+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: Preparing to execute with Rosetta Intel Translation: '/tmp/PKInstallSandbox.5StZ2u/Scripts/com.amazon.kpr4.UrxIpx/postinstall'
+2026-12-30 23:50:17+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: PackageKit: Executing script "postinstall" in /tmp/PKInstallSandbox.5StZ2u/Scripts/com.amazon.kpr4.UrxIpx
+2026-12-30 23:50:18+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: ./postinstall: [Kindle Previewer 4] postinstall complete
+2026-12-30 23:50:18+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: PackageKit: Hosted team responsible for script has been cleared.
+2026-12-30 23:50:18+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: Responsibility set back to self.
+2026-12-30 23:50:18+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Writing receipt for com.amazon.kpr4 to /Users/runner
+2026-12-30 23:50:18+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: Could not connect to AOT daemon
+2026-12-30 23:50:18+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Translation of Intel binaries failed.
+2026-12-30 23:50:18+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: releasing backupd
+2026-12-30 23:50:18+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: allow user idle system sleep
+2026-12-30 23:50:18+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Install Failed: Error Domain=PKInstallErrorDomain Code=129 "An error occurred while registering applications with the system." UserInfo={NSLocalizedDescription=An error occurred while registering applications with the system.} {
+	    NSLocalizedDescription = "An error occurred while registering applications with the system.";
+	}
+2026-12-30 23:50:18+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Cleared responsibility for install from 1520.
+2026-12-30 23:50:18+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Hosted team responsible for install has been cleared.
+2026-12-30 23:50:18+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Removing client PKInstallDaemonClient pid=1520, uid=501 (/usr/sbin/installer)
+2026-12-30 23:50:18+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1520]: install:didFailWithError:Error Domain=PKInstallErrorDomain Code=129 "An error occurred while registering applications with the system." UserInfo={NSLocalizedDescription=An error occurred while registering applications with the system.}
+2026-12-30 23:50:18+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1520]: PackageKit: Bypassing the enforcement checker since the destination is read/write
+2026-12-30 23:50:18+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1520]: Install failed: The Installer encountered an error that caused the installation to fail. Contact the software manufacturer for assistance.
+2026-12-30 23:50:23+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Architecture Translation: Distribution failed architecture check and is about to be re-executed as Intel.
+2026-12-30 23:50:23+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Architecture Translation: Process is about to get executed as Intel.
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Product archive /Users/runner/作業 フォルダ/確認用/tools/kindle-previewer/KindlePreviewer4.pkg trustLevel=350
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: External component packages (1) trustLevel=350
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: -[IFDInstallController(Private) _buildInstallPlanReturningError:]: location = file://localhost
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: -[IFDInstallController(Private) _buildInstallPlanReturningError:]: file://localhost/Users/runner/%E4%BD%9C%E6%A5%AD%20%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80/%E7%A2%BA%E8%AA%8D%E7%94%A8/tools/kindle-previewer/KindlePreviewer4.pkg#component.pkg
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Set authorization level to none for session
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Authorization is being checked, waiting until authorization arrives.
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Packages have been authorized for installation.
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Will use PK session
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Using authorization level of none for IFPKInstallElement
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: PackageKit: Bypassing the enforcement checker since the destination is read/write
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Install request is requesting Rosetta translation.
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Starting installation:
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Configuring volume "Macintosh HD"
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Preparing disk for local booted install.
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Free space on "Macintosh HD": 44.45 GB (44447707136 bytes).
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Create temporary directory "/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T//Install.1843z0Iwh6"
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: IFPKInstallElement (1 packages)
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Current Path: /usr/sbin/installer
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Current Path: /bin/bash
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Current Path: /bin/bash
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Current Path: /Users/runner/actions-runner/cached/bin/Runner.Worker
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Current Path: /Users/runner/actions-runner/cached/bin/Runner.Listener
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Current Path: /opt/hca/hosted-compute-agent
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Current Path: /bin/bash
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Adding client PKInstallDaemonClient pid=1843, uid=501 (/usr/sbin/installer)
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: PackageKit: Enqueuing install with framework-specified quality of service (utility)
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Set reponsibility for install to 932
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Hosted team responsibility for install set to team:(94KV3E626L)
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: ----- Begin install -----
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: request=PKInstallRequest <1 packages, destination=/Users/runner>
+2026-12-30 23:50:24+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: packages=(
+	    "PKLeopardPackage <id=com.amazon.kpr4, version=4.0.6, url=file:///Users/runner/%E4%BD%9C%E6%A5%AD%20%E3%83%95%E3%82%A9%E3%83%AB%E3%82%BF%E3%82%99/%E7%A2%BA%E8%AA%8D%E7%94%A8/tools/kindle-previewer/KindlePreviewer4.pkg#component.pkg>"
+	)
+2026-12-30 23:50:25+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Extracting file:///Users/runner/%E4%BD%9C%E6%A5%AD%20%E3%83%95%E3%82%A9%E3%83%AB%E3%82%BF%E3%82%99/%E7%A2%BA%E8%AA%8D%E7%94%A8/tools/kindle-previewer/KindlePreviewer4.pkg#component.pkg (destination=/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/4918A73D-EB2B-42A5-B5E5-9E985877FFBF.activeSandbox/Root, uid=501)
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Moving directory /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/4918A73D-EB2B-42A5-B5E5-9E985877FFBF.activeSandbox/Root/etc to /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/4918A73D-EB2B-42A5-B5E5-9E985877FFBF.activeSandbox/Root/private/etc in sandbox to account for symlink
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: prevent user idle system sleep
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: suspending backupd
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Using trashcan path /var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/PKInstallSandboxTrash/4918A73D-EB2B-42A5-B5E5-9E985877FFBF.sandboxTrash for sandbox /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/4918A73D-EB2B-42A5-B5E5-9E985877FFBF.activeSandbox
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Shoving /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/4918A73D-EB2B-42A5-B5E5-9E985877FFBF.activeSandbox/Root (3 items) to /Users/runner
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Parent bundle com.amazon.kpr4 will be atomically shoved.
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit (package_script_service): Preparing to execute script "./postinstall" in /private/tmp/PKInstallSandbox.nXKjuo/Scripts/com.amazon.kpr4.W4Spr1
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: PackageKit: Preparing to execute script "postinstall" in /tmp/PKInstallSandbox.nXKjuo/Scripts/com.amazon.kpr4.W4Spr1
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: Set responsibility to pid: 932, responsible_path: /opt/hca/hosted-compute-agent
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: Hosted team responsibility for script set to team:(94KV3E626L)
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: Preparing to execute with Rosetta Intel Translation: '/tmp/PKInstallSandbox.nXKjuo/Scripts/com.amazon.kpr4.W4Spr1/postinstall'
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: PackageKit: Executing script "postinstall" in /tmp/PKInstallSandbox.nXKjuo/Scripts/com.amazon.kpr4.W4Spr1
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: ./postinstall: [Kindle Previewer 4] postinstall complete
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: PackageKit: Hosted team responsible for script has been cleared.
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: Responsibility set back to self.
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Writing receipt for com.amazon.kpr4 to /Users/runner
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: Could not connect to AOT daemon
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Translation of Intel binaries failed.
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: releasing backupd
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: allow user idle system sleep
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Install Failed: Error Domain=PKInstallErrorDomain Code=129 "An error occurred while registering applications with the system." UserInfo={NSLocalizedDescription=An error occurred while registering applications with the system.} {
+	    NSLocalizedDescription = "An error occurred while registering applications with the system.";
+	}
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Cleared responsibility for install from 1843.
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Hosted team responsible for install has been cleared.
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Removing client PKInstallDaemonClient pid=1843, uid=501 (/usr/sbin/installer)
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: install:didFailWithError:Error Domain=PKInstallErrorDomain Code=129 "An error occurred while registering applications with the system." UserInfo={NSLocalizedDescription=An error occurred while registering applications with the system.}
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: PackageKit: Bypassing the enforcement checker since the destination is read/write
+2026-12-30 23:50:30+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[1843]: Install failed: The Installer encountered an error that caused the installation to fail. Contact the software manufacturer for assistance.
+2026-12-30 23:50:35+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Architecture Translation: Distribution failed architecture check and is about to be re-executed as Intel.
+2026-12-30 23:50:35+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Architecture Translation: Process is about to get executed as Intel.
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Product archive /Users/runner/作業 フォルダ/確認用/tools/kindle-previewer/KindlePreviewer4.pkg trustLevel=350
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: External component packages (1) trustLevel=350
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: -[IFDInstallController(Private) _buildInstallPlanReturningError:]: location = file://localhost
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: -[IFDInstallController(Private) _buildInstallPlanReturningError:]: file://localhost/Users/runner/%E4%BD%9C%E6%A5%AD%20%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80/%E7%A2%BA%E8%AA%8D%E7%94%A8/tools/kindle-previewer/KindlePreviewer4.pkg#component.pkg
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Set authorization level to none for session
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Authorization is being checked, waiting until authorization arrives.
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Packages have been authorized for installation.
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Will use PK session
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Using authorization level of none for IFPKInstallElement
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: PackageKit: Bypassing the enforcement checker since the destination is read/write
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Install request is requesting Rosetta translation.
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Starting installation:
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Configuring volume "Macintosh HD"
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Preparing disk for local booted install.
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Free space on "Macintosh HD": 44.44 GB (44436471808 bytes).
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Create temporary directory "/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T//Install.2065PbJdl2"
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: IFPKInstallElement (1 packages)
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Current Path: /usr/sbin/installer
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Current Path: /bin/bash
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Current Path: /bin/bash
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Current Path: /Users/runner/actions-runner/cached/bin/Runner.Worker
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Current Path: /Users/runner/actions-runner/cached/bin/Runner.Listener
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Current Path: /opt/hca/hosted-compute-agent
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Current Path: /bin/bash
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Adding client PKInstallDaemonClient pid=2065, uid=501 (/usr/sbin/installer)
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: PackageKit: Enqueuing install with framework-specified quality of service (utility)
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Set reponsibility for install to 932
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Hosted team responsibility for install set to team:(94KV3E626L)
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: ----- Begin install -----
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: request=PKInstallRequest <1 packages, destination=/Users/runner>
+2026-12-30 23:50:36+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: packages=(
+	    "PKLeopardPackage <id=com.amazon.kpr4, version=4.0.6, url=file:///Users/runner/%E4%BD%9C%E6%A5%AD%20%E3%83%95%E3%82%A9%E3%83%AB%E3%82%BF%E3%82%99/%E7%A2%BA%E8%AA%8D%E7%94%A8/tools/kindle-previewer/KindlePreviewer4.pkg#component.pkg>"
+	)
+2026-12-30 23:50:37+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Extracting file:///Users/runner/%E4%BD%9C%E6%A5%AD%20%E3%83%95%E3%82%A9%E3%83%AB%E3%82%BF%E3%82%99/%E7%A2%BA%E8%AA%8D%E7%94%A8/tools/kindle-previewer/KindlePreviewer4.pkg#component.pkg (destination=/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/BD5C9190-C0DC-483E-A667-8E79F1471F6D.activeSandbox/Root, uid=501)
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Moving directory /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/BD5C9190-C0DC-483E-A667-8E79F1471F6D.activeSandbox/Root/etc to /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/BD5C9190-C0DC-483E-A667-8E79F1471F6D.activeSandbox/Root/private/etc in sandbox to account for symlink
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: prevent user idle system sleep
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: suspending backupd
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Using trashcan path /var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/PKInstallSandboxTrash/BD5C9190-C0DC-483E-A667-8E79F1471F6D.sandboxTrash for sandbox /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/BD5C9190-C0DC-483E-A667-8E79F1471F6D.activeSandbox
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Shoving /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/BD5C9190-C0DC-483E-A667-8E79F1471F6D.activeSandbox/Root (3 items) to /Users/runner
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Parent bundle com.amazon.kpr4 will be atomically shoved.
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit (package_script_service): Preparing to execute script "./postinstall" in /private/tmp/PKInstallSandbox.0UpYw4/Scripts/com.amazon.kpr4.poreH3
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: PackageKit: Preparing to execute script "postinstall" in /tmp/PKInstallSandbox.0UpYw4/Scripts/com.amazon.kpr4.poreH3
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: Set responsibility to pid: 932, responsible_path: /opt/hca/hosted-compute-agent
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: Hosted team responsibility for script set to team:(94KV3E626L)
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: Preparing to execute with Rosetta Intel Translation: '/tmp/PKInstallSandbox.0UpYw4/Scripts/com.amazon.kpr4.poreH3/postinstall'
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: PackageKit: Executing script "postinstall" in /tmp/PKInstallSandbox.0UpYw4/Scripts/com.amazon.kpr4.poreH3
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: ./postinstall: [Kindle Previewer 4] postinstall complete
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: PackageKit: Hosted team responsible for script has been cleared.
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B package_script_service[1821]: Responsibility set back to self.
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Writing receipt for com.amazon.kpr4 to /Users/runner
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: Could not connect to AOT daemon
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Translation of Intel binaries failed.
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: releasing backupd
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: allow user idle system sleep
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Install Failed: Error Domain=PKInstallErrorDomain Code=129 "An error occurred while registering applications with the system." UserInfo={NSLocalizedDescription=An error occurred while registering applications with the system.} {
+	    NSLocalizedDescription = "An error occurred while registering applications with the system.";
+	}
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Cleared responsibility for install from 2065.
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Hosted team responsible for install has been cleared.
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installd[1678]: PackageKit: Removing client PKInstallDaemonClient pid=2065, uid=501 (/usr/sbin/installer)
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: install:didFailWithError:Error Domain=PKInstallErrorDomain Code=129 "An error occurred while registering applications with the system." UserInfo={NSLocalizedDescription=An error occurred while registering applications with the system.}
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: PackageKit: Bypassing the enforcement checker since the destination is read/write
+2026-12-30 23:50:41+00 sat12-bq147-ff269892-0491-4740-9b85-3819026adcb9-7EB155F5254B installer[2065]: Install failed: The Installer encountered an error that caused the installation to fail. Contact the software manufacturer for assistance.

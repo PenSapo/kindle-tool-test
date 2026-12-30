@@ -1,0 +1,16 @@
+== ��目 Wed Dec 30 23:50:02 UTC 2026
+installer: Package name is Kindle Previewer 4.0.6
+installer: Upgrading at base path /Users/runner
+installer: The upgrade failed. (The Installer encountered an error that caused the installation to fail. Contact the software manufacturer for assistance. An error occurred while registering applications with the system.)
+終了コード 1
+== ��目 Wed Dec 30 23:50:23 UTC 2026
+installer: Package name is Kindle Previewer 4.0.6
+installer: Upgrading at base path /Users/runner
+installer: The upgrade failed. (The Installer encountered an error that caused the installation to fail. Contact the software manufacturer for assistance. An error occurred while registering applications with the system.)
+終了コード 1
+== ��目 Wed Dec 30 23:50:35 UTC 2026
+installer: Package name is Kindle Previewer 4.0.6
+installer: Upgrading at base path /Users/runner
+installer: The upgrade failed. (The Installer encountered an error that caused the installation to fail. Contact the software manufacturer for assistance. An error occurred while registering applications with the system.)
+終了コード 1
+com.amazon.kpr4
