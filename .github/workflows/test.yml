@@ -18,6 +18,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Full test
         continue-on-error: true
+        timeout-minutes: 12
         shell: bash
         run: |
           bash rosetta_test.sh ${{ matrix.rosetta }} || true
