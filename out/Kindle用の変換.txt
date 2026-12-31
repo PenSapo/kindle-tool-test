@@ -1,0 +1,14 @@
+
+**************************************************
+
+Kindle Previewer 4.0.6 Copyright (c) Amazon.com
+
+**************************************************
+
+Checking specified arguments.
+Processing 1/1 book(s).
+Pre-processing in progress.
+Book converted successfully! : /Users/runner/作業 フォルダ/確認用/tools/動作確認/見本/見本.epub
+Running Quality Checks.
+Post-processing in progress.
+Writing output/log files to /Users/runner/作業 フォルダ/確認用/tools/動作確認/変換結果
