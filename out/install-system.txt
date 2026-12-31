@@ -1,0 +1,150 @@
+2026-12-31 16:54:28+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Architecture Translation: Distribution failed architecture check and is about to be re-executed as Intel.
+2026-12-31 16:54:28+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Architecture Translation: Process is about to get executed as Intel.
+2026-12-31 16:54:30+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 softwareupdated[295]: Adding client SUUpdateServiceClient pid=1713, uid=501, installAuth=NO rights=(), transactions=0 (/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari)
+2026-12-31 16:54:31+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 softwareupdated[295]: SUOSUServiceDaemon: Untracked client connected: Safari (type = untracked, pid = 1713, uid = 501, path = /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari)
+2026-12-31 16:54:31+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 Safari[1713]: SUOSUShimController: Time interval since last scan: 1421747.2 (updates available: 0)
+2026-12-31 16:54:31+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 softwareupdated[295]: Adding client SUUpdateServiceClient pid=1713, uid=501, installAuth=NO rights=(), transactions=0 (/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari)
+2026-12-31 16:54:31+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 Safari[1713]: Controller: currentPallasAudience - (null), shouldScan - 1, productKeysInActiveForegroundTransactions - 0, client = 6, shouldScanForClient: 0, foregroundScan: 0
+2026-12-31 16:54:31+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 Safari[1713]: SUOSUShimController: Refreshing available updates after startup.
+2026-12-31 16:54:31+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 Safari[1713]: SUOSUShimController: no need to set properties b/c updates didn't change
+2026-12-31 16:54:31+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 Safari[1713]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Evaluating products to determine the latest qualifying MajorOS product
+2026-12-31 16:54:31+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 Safari[1713]: SUPreferenceManager: Setting LastRecommendedMajorOSBundleIdentifier =
+2026-12-31 16:54:31+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 softwareupdated[295]: Client Pid:1713 tried to set an SU Preference but is not entitled!
+2026-12-31 16:54:31+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 Safari[1713]: SUPreferenceManager: Failed to set object of class: __NSCFConstantString for key: LastRecommendedMajorOSBundleIdentifier with error: Error Domain=SUPreferenceManagerErrorDomain Code=1 "(null)"
+2026-12-31 16:54:31+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 Safari[1713]: Query for available updates: FINISHED
+2026-12-31 16:54:31+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 Safari[1713]: SUOSUSafariController: No product available, clearing content
+2026-12-31 16:54:31+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 Safari[1713]: SUOSUShimController: Armed: 0, with mode: 0, date: (null), updates queued for later: (
+	)
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Product archive /Users/runner/作業 フォルダ/確認用/tools/kindle-previewer/KindlePreviewer4.pkg trustLevel=350
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: External component packages (1) trustLevel=350
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: -[IFDInstallController(Private) _buildInstallPlanReturningError:]: location = file://localhost
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: -[IFDInstallController(Private) _buildInstallPlanReturningError:]: file://localhost/Users/runner/%E4%BD%9C%E6%A5%AD%20%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80/%E7%A2%BA%E8%AA%8D%E7%94%A8/tools/kindle-previewer/KindlePreviewer4.pkg#component.pkg
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Set authorization level to none for session
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Authorization is being checked, waiting until authorization arrives.
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Packages have been authorized for installation.
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Will use PK session
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Using authorization level of none for IFPKInstallElement
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: PackageKit: Bypassing the enforcement checker since the destination is read/write
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Install request is requesting Rosetta translation.
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Starting installation:
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Configuring volume "Macintosh HD"
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Preparing disk for local booted install.
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Free space on "Macintosh HD": 101.05 GB (101053263872 bytes).
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Create temporary directory "/var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/T//Install.1719Aii7qr"
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: IFPKInstallElement (1 packages)
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Current Path: /usr/sbin/installer
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Current Path: /bin/bash
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Current Path: /bin/bash
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Current Path: /Users/runner/actions-runner/cached/bin/Runner.Worker
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Current Path: /Users/runner/actions-runner/cached/bin/Runner.Listener
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Current Path: /opt/hca/hosted-compute-agent
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Current Path: /bin/bash
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: installd: Starting
+2026-12-31 16:54:44+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: installd: uid=501, euid=501
+2026-12-31 16:54:45+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: Adding client PKInstallDaemonClient pid=1719, uid=501 (/usr/sbin/installer)
+2026-12-31 16:54:45+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: PackageKit: Enqueuing install with framework-specified quality of service (utility)
+2026-12-31 16:54:45+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: Set reponsibility for install to 1000
+2026-12-31 16:54:45+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: Hosted team responsibility for install set to team:(94KV3E626L)
+2026-12-31 16:54:45+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: ----- Begin install -----
+2026-12-31 16:54:45+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: request=PKInstallRequest <1 packages, destination=/Users/runner>
+2026-12-31 16:54:45+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: packages=(
+	    "PKLeopardPackage <id=com.amazon.kpr4, version=4.0.6, url=file:///Users/runner/%E4%BD%9C%E6%A5%AD%20%E3%83%95%E3%82%A9%E3%83%AB%E3%82%BF%E3%82%99/%E7%A2%BA%E8%AA%8D%E7%94%A8/tools/kindle-previewer/KindlePreviewer4.pkg#component.pkg>"
+	)
+2026-12-31 16:54:46+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: Extracting file:///Users/runner/%E4%BD%9C%E6%A5%AD%20%E3%83%95%E3%82%A9%E3%83%AB%E3%82%BF%E3%82%99/%E7%A2%BA%E8%AA%8D%E7%94%A8/tools/kindle-previewer/KindlePreviewer4.pkg#component.pkg (destination=/private/var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/C/PKInstallSandboxManager/CA73D9FC-6263-4813-98CE-85A4AB2C2ED2.activeSandbox/Root, uid=501)
+2026-12-31 16:54:51+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: Moving directory /private/var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/C/PKInstallSandboxManager/CA73D9FC-6263-4813-98CE-85A4AB2C2ED2.activeSandbox/Root/etc to /private/var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/C/PKInstallSandboxManager/CA73D9FC-6263-4813-98CE-85A4AB2C2ED2.activeSandbox/Root/private/etc in sandbox to account for symlink
+2026-12-31 16:54:51+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: prevent user idle system sleep
+2026-12-31 16:54:51+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: suspending backupd
+2026-12-31 16:54:51+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: Using trashcan path /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/T/PKInstallSandboxTrash/CA73D9FC-6263-4813-98CE-85A4AB2C2ED2.sandboxTrash for sandbox /private/var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/C/PKInstallSandboxManager/CA73D9FC-6263-4813-98CE-85A4AB2C2ED2.activeSandbox
+2026-12-31 16:54:51+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: Shoving /private/var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/C/PKInstallSandboxManager/CA73D9FC-6263-4813-98CE-85A4AB2C2ED2.activeSandbox/Root (3 items) to /Users/runner
+2026-12-31 16:54:51+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: Parent bundle com.amazon.kpr4 will be atomically shoved.
+2026-12-31 16:54:51+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit (package_script_service): Preparing to execute script "./postinstall" in /private/tmp/PKInstallSandbox.UdQVb6/Scripts/com.amazon.kpr4.Ob19Gh
+2026-12-31 16:54:51+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 package_script_service[2051]: PackageKit: Preparing to execute script "postinstall" in /tmp/PKInstallSandbox.UdQVb6/Scripts/com.amazon.kpr4.Ob19Gh
+2026-12-31 16:54:51+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 package_script_service[2051]: Set responsibility to pid: 1000, responsible_path: /opt/hca/hosted-compute-agent
+2026-12-31 16:54:51+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 package_script_service[2051]: Hosted team responsibility for script set to team:(94KV3E626L)
+2026-12-31 16:54:51+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 package_script_service[2051]: Preparing to execute with Rosetta Intel Translation: '/tmp/PKInstallSandbox.UdQVb6/Scripts/com.amazon.kpr4.Ob19Gh/postinstall'
+2026-12-31 16:54:51+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 package_script_service[2051]: PackageKit: Executing script "postinstall" in /tmp/PKInstallSandbox.UdQVb6/Scripts/com.amazon.kpr4.Ob19Gh
+2026-12-31 16:54:51+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 package_script_service[2051]: ./postinstall: [Kindle Previewer 4] postinstall complete
+2026-12-31 16:54:51+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 package_script_service[2051]: PackageKit: Hosted team responsible for script has been cleared.
+2026-12-31 16:54:51+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 package_script_service[2051]: Responsibility set back to self.
+2026-12-31 16:54:52+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: Writing receipt for com.amazon.kpr4 to /Users/runner
+2026-12-31 16:54:52+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Frameworks/hermes.framework/Versions/0/hermes
+2026-12-31 16:54:53+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Frameworks/libJavaScriptCoreKRF.dylib
+2026-12-31 16:54:56+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Frameworks/libWebCoreKRF.dylib
+2026-12-31 16:54:56+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Frameworks/libWebCoreViewer.dylib
+2026-12-31 16:54:57+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Frameworks/libkindlepdf-shared.dylib
+2026-12-31 16:54:58+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/MacOS/Kindle Previewer 4
+2026-12-31 16:54:59+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/MacOS/Server_KRF4
+2026-12-31 16:55:00+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/FontValidator
+2026-12-31 16:55:03+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/KindleImageProcessor
+2026-12-31 16:55:04+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/Mobi8LocationDumper
+2026-12-31 16:55:04+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/MobiContentDumper
+2026-12-31 16:55:05+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/htmlcleanerapp
+2026-12-31 16:55:06+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/kindlegen
+2026-12-31 16:55:10+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 softwareupdated[295]: SUOSUServiceDaemon: Periodic autoupdate action called
+2026-12-31 16:55:10+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 softwareupdated[295]: -[SUOSUServiceDaemon doPeriodicActions]: Doing periodic auto update action
+2026-12-31 16:55:10+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 softwareupdated[295]: SUOSUServiceClientManager: Chose on-console client: SoftwareUpdateNotificationManager (type = sunm, pid = 453, uid = 501, path = /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Versions/A/Resources/SoftwareUpdateNotificationManager.app/Contents/MacOS/SoftwareUpdateNotificationManager)
+2026-12-31 16:55:10+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/phantomjs
+2026-12-31 16:55:11+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/striptool
+2026-12-31 16:55:11+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/Frameworks/libz.1.dylib
+2026-12-31 16:55:11+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jaotc
+2026-12-31 16:55:11+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jar
+2026-12-31 16:55:12+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 softwareupdated[295]: -[SUOSUServiceDaemon _mobileKeyBagStashStateForUser:]: uid: 501, stashState: 2, result: 0
+2026-12-31 16:55:12+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jarsigner
+2026-12-31 16:55:12+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/java
+2026-12-31 16:55:12+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/javac
+2026-12-31 16:55:12+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/javadoc
+2026-12-31 16:55:12+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/javap
+2026-12-31 16:55:13+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jcmd
+2026-12-31 16:55:13+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jconsole
+2026-12-31 16:55:13+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jdb
+2026-12-31 16:55:13+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jdeprscan
+2026-12-31 16:55:13+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jdeps
+2026-12-31 16:55:13+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jhsdb
+2026-12-31 16:55:14+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jimage
+2026-12-31 16:55:14+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jinfo
+2026-12-31 16:55:14+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jjs
+2026-12-31 16:55:14+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jlink
+2026-12-31 16:55:14+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jmap
+2026-12-31 16:55:14+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jmod
+2026-12-31 16:55:15+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jps
+2026-12-31 16:55:15+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jrunscript
+2026-12-31 16:55:15+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jshell
+2026-12-31 16:55:15+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jstack
+2026-12-31 16:55:15+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jstat
+2026-12-31 16:55:16+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jstatd
+2026-12-31 16:55:16+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/keytool
+2026-12-31 16:55:16+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/pack200
+2026-12-31 16:55:16+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/rmic
+2026-12-31 16:55:16+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/rmid
+2026-12-31 16:55:17+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/rmiregistry
+2026-12-31 16:55:17+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/serialver
+2026-12-31 16:55:17+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/unpack200
+2026-12-31 16:55:17+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/lib/jspawnhelper
+2026-12-31 16:55:17+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/lib/libBoo.dylib
+2026-12-31 16:55:17+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: Translated 50 binaries.
+2026-12-31 16:55:17+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: Touched bundle /Users/runner/Applications/Kindle Previewer 4.app
+2026-12-31 16:55:17+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: Installed "Kindle Previewer 4.0.6" ()
+2026-12-31 16:55:17+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: Successfully wrote install history to /Library/Receipts/InstallHistory.plist
+2026-12-31 16:55:17+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: releasing backupd
+2026-12-31 16:55:17+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: allow user idle system sleep
+2026-12-31 16:55:17+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: ----- End install -----
+2026-12-31 16:55:17+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: 32.7s elapsed install time
+2026-12-31 16:55:17+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: Cleared responsibility for install from 1719.
+2026-12-31 16:55:17+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: Hosted team responsible for install has been cleared.
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: PackageKit: Registered bundle file:///Users/runner/Applications/Kindle%20Previewer%204.app/ for uid 501
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installd[1894]: PackageKit: Removing client PKInstallDaemonClient pid=1719, uid=501 (/usr/sbin/installer)
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: PackageKit: Bypassing the enforcement checker since the destination is read/write
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Running install actions
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Removing temporary directory "/var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/T//Install.1719Aii7qr"
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Finalize disk "Macintosh HD"
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: Notifying system of updated components
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: 
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: **** Summary Information ****
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]:   Operation      Elapsed time
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: -----------------------------
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]:        disk      0.01 seconds
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]:      script      0.01 seconds
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]:        zero      0.02 seconds
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]:     install      34.17 seconds
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]:     -total-      34.21 seconds
+2026-12-31 16:55:18+00 sat12-bq153-c3c4c0d0-9c56-4d38-a94e-7cb0d2012cd4-BE48AE18EE91 installer[1719]: 
