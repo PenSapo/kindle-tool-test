@@ -5,16 +5,16 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: test
+  group: test-os
   cancel-in-progress: true
 jobs:
   test:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-15]
-        rosetta: [kill, leave]
-        try: [1, 2]
+        os: [macos-14, macos-26]
+        rosetta: [kill]
+        try: [1]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     steps:
