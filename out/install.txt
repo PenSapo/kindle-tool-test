@@ -1,0 +1,7 @@
+== 1回目 Thu Dec 31 00:05:27 UTC 2026
+installer: Package name is Kindle Previewer 4.0.6
+installer: Upgrading at base path /Users/runner
+installer: The upgrade failed. (The Installer encountered an error that caused the installation to fail. Contact the software manufacturer for assistance. An error occurred while registering applications with the system.)
+終了コード 1
+読み込み /System/Library/LaunchDaemons/com.apple.oahd.plist 0
+== 2回目 Thu Dec 31 00:05:50 UTC 2026

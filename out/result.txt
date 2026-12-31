@@ -1,0 +1,14 @@
+Darwin arm64
+成功 python の用意
+成功 pandoc の用意
+成功 java の用意
+成功 epubcheck の用意
+成功 node の用意
+成功 textlintの用意
+成功 Kindle Previewerのダウンロード
+成功 署名の確認
+成功 規約の取り出し
+成功 規約のファイル
+成功 規約の文章の読み取り
+成功 規約の表示
+501
