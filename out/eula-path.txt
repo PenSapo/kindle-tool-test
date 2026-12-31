@@ -1,0 +1,10 @@
+tools/kindle-previewer/規約/Resources/de.lproj/EULA.html
+tools/kindle-previewer/規約/Resources/ja.lproj/EULA.html
+tools/kindle-previewer/規約/Resources/en.lproj/EULA.html
+tools/kindle-previewer/規約/Resources/es.lproj/EULA.html
+tools/kindle-previewer/規約/Resources/it.lproj/EULA.html
+tools/kindle-previewer/規約/Resources/ru.lproj/EULA.html
+tools/kindle-previewer/規約/Resources/fr.lproj/EULA.html
+tools/kindle-previewer/規約/Resources/nl.lproj/EULA.html
+tools/kindle-previewer/規約/Resources/pt.lproj/EULA.html
+tools/kindle-previewer/規約/Resources/zh.lproj/EULA.html
