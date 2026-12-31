@@ -7,7 +7,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-14, macos-latest]
+        os: [macos-latest]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     steps:
@@ -15,4 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.13'}
       - run: python -m pip install -q pypdfium2 pillow pypdf
-      - run: python -X utf8 cmyk_test.py .
+      - run: |
+          python -X utf8 cmyk_test.py . | tee out.txt
+          echo "::notice::macOS $(sw_vers -productVersion) $(uname -m) / $(tr "\n" " " < out.txt)"
+        shell: bash
