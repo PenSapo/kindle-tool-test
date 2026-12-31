@@ -1,0 +1,150 @@
+2026-12-31 00:58:57+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD root[1239]: Begin script: load_rosetta
+2026-12-31 00:58:57+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD system_installd[533]: postinstall: 1242
+2026-12-31 00:58:57+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD root[1244]: End script: load_rosetta
+2026-12-31 00:58:57+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD root[1245]: 1 Install Scripts run.
+2026-12-31 00:58:57+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD system_installd[533]: PackageKit: Writing system content receipt for com.apple.pkg.RosettaUpdateAuto to /
+2026-12-31 00:58:57+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD system_installd[533]: Installed "RosettaUpdateAuto" ()
+2026-12-31 00:58:57+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD system_installd[533]: Successfully wrote install history to /Library/Receipts/InstallHistory.plist
+2026-12-31 00:58:57+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD install_monitor[1233]: Re-included: /Applications, /Library, /System, /bin, /private, /sbin, /usr
+2026-12-31 00:58:58+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD system_installd[533]: PackageKit: releasing backupd
+2026-12-31 00:58:58+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD system_installd[533]: PackageKit: allow user idle system sleep
+2026-12-31 00:58:58+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD system_installd[533]: PackageKit: ----- End install -----
+2026-12-31 00:58:58+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD system_installd[533]: PackageKit: 1.0s elapsed install time
+2026-12-31 00:58:58+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD system_installd[533]: PackageKit: Cleared responsibility for install from 1226.
+2026-12-31 00:58:58+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD system_installd[533]: PackageKit: Running idle tasks
+2026-12-31 00:58:58+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD system_installd[533]: PackageKit: Removing client PKInstallDaemonClient pid=1226, uid=502 (/usr/sbin/softwareupdate)
+2026-12-31 00:58:58+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD system_installd[533]: PackageKit: Done with sandbox removals
+2026-12-31 00:58:58+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD softwareupdated[278]: Removing client SUUpdateServiceClient pid=1226, uid=502, installAuth=NO rights=(), transactions=0 (/usr/sbin/softwareupdate)
+2026-12-31 00:58:58+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD softwareupdated[278]: Removing client SUUpdateServiceClient pid=1226, uid=502, installAuth=NO rights=(), transactions=0 (/usr/sbin/softwareupdate)
+2026-12-31 00:58:58+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD softwareupdated[278]: SUOSUServiceClientManager: Chose on-console client: SoftwareUpdateNotificationManager (type = sunm, pid = 721, uid = 501, path = /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Versions/A/Resources/SoftwareUpdateNotificationManager.app/Contents/MacOS/SoftwareUpdateNotificationManager)
+2026-12-31 00:59:25+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Architecture Translation: Distribution failed architecture check and is about to be re-executed as Intel.
+2026-12-31 00:59:25+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Architecture Translation: Process is about to get executed as Intel.
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Product archive /Users/runner/作業 フォルダ/確認用/tools/kindle-previewer/KindlePreviewer4.pkg trustLevel=350
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: External component packages (1) trustLevel=350
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: -[IFDInstallController(Private) _buildInstallPlanReturningError:]: location = file://localhost
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: -[IFDInstallController(Private) _buildInstallPlanReturningError:]: file://localhost/Users/runner/%E4%BD%9C%E6%A5%AD%20%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80/%E7%A2%BA%E8%AA%8D%E7%94%A8/tools/kindle-previewer/KindlePreviewer4.pkg#component.pkg
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Set authorization level to none for session
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Authorization is being checked, waiting until authorization arrives.
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Packages have been authorized for installation.
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Will use PK session
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Using authorization level of none for IFPKInstallElement
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: PackageKit: Bypassing the enforcement checker since the destination is read/write
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Install request is requesting Rosetta translation.
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Starting installation:
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Configuring volume "Macintosh HD"
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Preparing disk for local booted install.
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Free space on "Macintosh HD": 45.58 GB (45579722752 bytes).
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Create temporary directory "/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T//Install.1622DCNbn1"
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: IFPKInstallElement (1 packages)
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Current Path: /usr/sbin/installer
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Current Path: /bin/bash
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Current Path: /bin/bash
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Current Path: /Users/runner/actions-runner/cached/bin/Runner.Worker
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Current Path: /Users/runner/actions-runner/cached/bin/Runner.Listener
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Current Path: /opt/hca/hosted-compute-agent
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Current Path: /bin/bash
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: installd: Starting
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: installd: uid=501, euid=501
+2026-12-31 00:59:34+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: Adding client PKInstallDaemonClient pid=1622, uid=501 (/usr/sbin/installer)
+2026-12-31 00:59:35+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: PackageKit: Enqueuing install with framework-specified quality of service (utility)
+2026-12-31 00:59:35+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: Set reponsibility for install to 993
+2026-12-31 00:59:35+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: Hosted team responsibility for install set to team:(94KV3E626L)
+2026-12-31 00:59:35+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: ----- Begin install -----
+2026-12-31 00:59:35+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: request=PKInstallRequest <1 packages, destination=/Users/runner>
+2026-12-31 00:59:35+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: packages=(
+	    "PKLeopardPackage <id=com.amazon.kpr4, version=4.0.6, url=file:///Users/runner/%E4%BD%9C%E6%A5%AD%20%E3%83%95%E3%82%A9%E3%83%AB%E3%82%BF%E3%82%99/%E7%A2%BA%E8%AA%8D%E7%94%A8/tools/kindle-previewer/KindlePreviewer4.pkg#component.pkg>"
+	)
+2026-12-31 00:59:36+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: Extracting file:///Users/runner/%E4%BD%9C%E6%A5%AD%20%E3%83%95%E3%82%A9%E3%83%AB%E3%82%BF%E3%82%99/%E7%A2%BA%E8%AA%8D%E7%94%A8/tools/kindle-previewer/KindlePreviewer4.pkg#component.pkg (destination=/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/194E9A7A-59EC-468D-975B-78F015E1385D.activeSandbox/Root, uid=501)
+2026-12-31 00:59:40+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: Moving directory /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/194E9A7A-59EC-468D-975B-78F015E1385D.activeSandbox/Root/etc to /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/194E9A7A-59EC-468D-975B-78F015E1385D.activeSandbox/Root/private/etc in sandbox to account for symlink
+2026-12-31 00:59:40+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: prevent user idle system sleep
+2026-12-31 00:59:40+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: suspending backupd
+2026-12-31 00:59:40+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: Using trashcan path /var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/PKInstallSandboxTrash/194E9A7A-59EC-468D-975B-78F015E1385D.sandboxTrash for sandbox /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/194E9A7A-59EC-468D-975B-78F015E1385D.activeSandbox
+2026-12-31 00:59:40+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: Shoving /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/C/PKInstallSandboxManager/194E9A7A-59EC-468D-975B-78F015E1385D.activeSandbox/Root (3 items) to /Users/runner
+2026-12-31 00:59:40+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: Parent bundle com.amazon.kpr4 will be atomically shoved.
+2026-12-31 00:59:40+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit (package_script_service): Preparing to execute script "./postinstall" in /private/tmp/PKInstallSandbox.TNhGlV/Scripts/com.amazon.kpr4.IgCMEF
+2026-12-31 00:59:40+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD package_script_service[1791]: PackageKit: Preparing to execute script "postinstall" in /tmp/PKInstallSandbox.TNhGlV/Scripts/com.amazon.kpr4.IgCMEF
+2026-12-31 00:59:40+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD package_script_service[1791]: Set responsibility to pid: 993, responsible_path: /opt/hca/hosted-compute-agent
+2026-12-31 00:59:40+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD package_script_service[1791]: Hosted team responsibility for script set to team:(94KV3E626L)
+2026-12-31 00:59:40+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD package_script_service[1791]: Preparing to execute with Rosetta Intel Translation: '/tmp/PKInstallSandbox.TNhGlV/Scripts/com.amazon.kpr4.IgCMEF/postinstall'
+2026-12-31 00:59:40+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD package_script_service[1791]: PackageKit: Executing script "postinstall" in /tmp/PKInstallSandbox.TNhGlV/Scripts/com.amazon.kpr4.IgCMEF
+2026-12-31 00:59:41+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD package_script_service[1791]: ./postinstall: [Kindle Previewer 4] postinstall complete
+2026-12-31 00:59:41+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD package_script_service[1791]: PackageKit: Hosted team responsible for script has been cleared.
+2026-12-31 00:59:41+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD package_script_service[1791]: Responsibility set back to self.
+2026-12-31 00:59:41+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: Writing receipt for com.amazon.kpr4 to /Users/runner
+2026-12-31 00:59:41+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Frameworks/hermes.framework/Versions/0/hermes
+2026-12-31 00:59:42+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Frameworks/libJavaScriptCoreKRF.dylib
+2026-12-31 00:59:45+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Frameworks/libWebCoreKRF.dylib
+2026-12-31 00:59:45+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Frameworks/libWebCoreViewer.dylib
+2026-12-31 00:59:46+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Frameworks/libkindlepdf-shared.dylib
+2026-12-31 00:59:47+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/MacOS/Kindle Previewer 4
+2026-12-31 00:59:47+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/MacOS/Server_KRF4
+2026-12-31 00:59:48+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/FontValidator
+2026-12-31 00:59:50+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/KindleImageProcessor
+2026-12-31 00:59:51+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/Mobi8LocationDumper
+2026-12-31 00:59:51+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/MobiContentDumper
+2026-12-31 00:59:52+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/htmlcleanerapp
+2026-12-31 00:59:53+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/kindlegen
+2026-12-31 00:59:57+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/phantomjs
+2026-12-31 00:59:58+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/bin/striptool
+2026-12-31 00:59:58+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/Frameworks/libz.1.dylib
+2026-12-31 00:59:58+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jaotc
+2026-12-31 00:59:59+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jar
+2026-12-31 00:59:59+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jarsigner
+2026-12-31 00:59:59+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/java
+2026-12-31 00:59:59+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/javac
+2026-12-31 00:59:59+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/javadoc
+2026-12-31 00:59:59+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/javap
+2026-12-31 01:00:00+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jcmd
+2026-12-31 01:00:00+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jconsole
+2026-12-31 01:00:00+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jdb
+2026-12-31 01:00:00+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jdeprscan
+2026-12-31 01:00:01+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jdeps
+2026-12-31 01:00:01+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jhsdb
+2026-12-31 01:00:01+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jimage
+2026-12-31 01:00:01+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jinfo
+2026-12-31 01:00:02+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jjs
+2026-12-31 01:00:02+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jlink
+2026-12-31 01:00:02+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jmap
+2026-12-31 01:00:02+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jmod
+2026-12-31 01:00:02+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jps
+2026-12-31 01:00:03+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jrunscript
+2026-12-31 01:00:03+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jshell
+2026-12-31 01:00:03+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jstack
+2026-12-31 01:00:03+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jstat
+2026-12-31 01:00:03+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/jstatd
+2026-12-31 01:00:03+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/keytool
+2026-12-31 01:00:04+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/pack200
+2026-12-31 01:00:04+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/rmic
+2026-12-31 01:00:04+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/rmid
+2026-12-31 01:00:04+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/rmiregistry
+2026-12-31 01:00:04+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/serialver
+2026-12-31 01:00:04+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/bin/unpack200
+2026-12-31 01:00:04+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/jre/lib/jspawnhelper
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: oahd translated /Users/runner/Applications/Kindle Previewer 4.app/Contents/Resources/KFXGen/lib/libBoo.dylib
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: Translated 50 binaries.
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: Touched bundle /Users/runner/Applications/Kindle Previewer 4.app
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: Installed "Kindle Previewer 4.0.6" ()
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: Successfully wrote install history to /Library/Receipts/InstallHistory.plist
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: releasing backupd
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: allow user idle system sleep
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: ----- End install -----
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: 30.0s elapsed install time
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: Cleared responsibility for install from 1622.
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: Hosted team responsible for install has been cleared.
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: PackageKit: Registered bundle file:///Users/runner/Applications/Kindle%20Previewer%204.app/ for uid 501
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installd[1769]: PackageKit: Removing client PKInstallDaemonClient pid=1622, uid=501 (/usr/sbin/installer)
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: PackageKit: Bypassing the enforcement checker since the destination is read/write
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Running install actions
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Removing temporary directory "/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T//Install.1622DCNbn1"
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Finalize disk "Macintosh HD"
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: Notifying system of updated components
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: 
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: **** Summary Information ****
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]:   Operation      Elapsed time
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: -----------------------------
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]:        disk      0.01 seconds
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]:      script      0.00 seconds
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]:        zero      0.01 seconds
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]:     install      30.76 seconds
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]:     -total-      30.78 seconds
+2026-12-31 01:00:05+00 sjc20-bb711-9a969ecf-ab6f-45a5-b9d0-ac40aa8af6ed-BA60F7486FFD installer[1622]: 

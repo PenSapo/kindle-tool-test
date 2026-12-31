@@ -1,0 +1,119 @@
++ 00:58:53 sw_vers -productVersion
+15.8.3
++ 00:58:53 csrutil status
+System Integrity Protection status: disabled.
++ 00:58:53 echo '== 許諾の表示（同意しない場合）'
+== 許諾の表示（同意しない場合）
++ 00:58:53 echo n
++ 00:58:53 T 60 softwareupdate --install-rosetta
++ 00:58:53 perl -e 'alarm shift; exec @ARGV' 60 softwareupdate --install-rosetta
+I have read and agree to the terms of the software license agreement. A list of Apple SLAs may be found here: https://www.apple.com/legal/sla/
+Type A and press return to agree: + 00:58:53 echo '終了コード 1'
+終了コード 1
++ 00:58:53 OAH=/Library/Apple/usr/libexec/oah
++ 00:58:53 T 30 arch -x86_64 /usr/bin/true
++ 00:58:53 perl -e 'alarm shift; exec @ARGV' 30 arch -x86_64 /usr/bin/true
++ 00:58:53 echo '最初の状態 0'
+最初の状態 0
++ 00:58:53 ls -la /Library/Apple/usr/libexec/oah /var/db/oah
++ 00:58:53 head
+/Library/Apple/usr/libexec/oah:
+total 400
+drwxr-xr-x  7 root  wheel     224 Dec 15 03:49 .
+drwxr-xr-x  4 root  wheel     128 Dec 15 04:12 ..
+lrwxr-xr-x  1 root  wheel      32 Dec 15 03:49 debugserver -> /usr/libexec/rosetta/debugserver
+-rwxr-xr-x  1 root  wheel  464320 Oct 12 06:49 libRosettaRuntime
+drwxr-xr-x  4 root  wheel     128 Oct 12 06:04 RosettaLinux
+lrwxr-xr-x  1 root  wheel      28 Dec 15 03:49 runtime -> /usr/libexec/rosetta/runtime
+lrwxr-xr-x  1 root  wheel      35 Dec 15 03:49 translate_tool -> /usr/libexec/rosetta/translate_tool
+
++ 00:58:53 pgrep -l oahd
+441 oahd
++ 00:58:53 sudo mv /Library/Apple/usr/libexec/oah /Library/Apple/usr/libexec/oah_off
++ 00:58:53 echo '取り外し 0'
+取り外し 0
++ 00:58:53 sudo pkgutil --forget com.apple.pkg.RosettaUpdateAuto
+Unknown error Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory".
+Forgot package 'com.apple.pkg.RosettaUpdateAuto' on '/'.
++ 00:58:53 ls -la /System/Library/LaunchDaemons/com.apple.oahd-root-helper.plist /System/Library/LaunchDaemons/com.apple.oahd.plist /Library/Apple/System/Library/LaunchDaemons/
+-rw-r--r--  1 root  wheel  502 Nov  5 07:31 /System/Library/LaunchDaemons/com.apple.oahd-root-helper.plist
+-rw-r--r--  1 root  wheel  911 Nov  5 07:31 /System/Library/LaunchDaemons/com.apple.oahd.plist
+
+/Library/Apple/System/Library/LaunchDaemons/:
+total 48
+drwxr-xr-x   9 root  wheel   288 Dec 15 04:38 .
+drwxr-xr-x  10 root  wheel   320 Dec 15 04:33 ..
+lrwxr-xr-x   1 root  wheel    87 Nov  5 07:31 com.apple.deviceinterfaced.plist -> ../PrivateFrameworks/DeviceInterface.framework/Support/com.apple.deviceinterfaced.plist
+-rw-r--r--   1 root  wheel   720 Oct  3  2025 com.apple.dt.RemotePairingDataVaultHelper.plist
+-rw-r--r--   1 root  wheel   167 Oct 29  2022 com.apple.rpmuxd.plist
+-rw-r--r--   1 root  wheel   925 Oct  3  2025 com.apple.usbmuxd.plist
+-rw-r--r--   1 root  wheel  1810 Nov  5 07:31 com.apple.XProtect.daemon.scan.plist
+-rw-r--r--   1 root  wheel   599 Nov  5 07:31 com.apple.XProtect.daemon.scan.startup.plist
+-rw-r--r--   1 root  wheel   643 Nov  5 07:31 com.apple.XprotectFramework.PluginService.plist
++ 00:58:53 T 20 launchctl print system/com.apple.oahd
++ 00:58:53 grep -E 'path|program|state'
++ 00:58:53 perl -e 'alarm shift; exec @ARGV' 20 launchctl print system/com.apple.oahd
+	path = /System/Library/LaunchDaemons/com.apple.oahd.plist
+	state = running
+	program = /usr/libexec/rosetta/oahd
+	properties = inferred program | system service | exponential throttling | tle system
++ 00:58:53 '[' kill = bootout ']'
++ 00:58:53 '[' kill = kill ']'
++ 00:58:53 sudo pkill -9 oahd
++ 00:58:53 head -5
++ 00:58:53 sudo ls -la /var/db/oah
+total 16
+drwxr-xr-x@    5 _oahd  _oahd    160 Dec 15 03:50 .
+drwxr-xr-x   118 root   wheel   3776 Dec 31 00:58 ..
+drwxr-xr-x@ 1369 _oahd  _oahd  43808 Dec 31 00:58 189146a22b4ba138089971aa6782ae6219f2039f4542b61ebed2895f8eb0244a
+-rw-------@    1 _oahd  _oahd     32 Dec 15 03:49 Oah.version
++ 00:58:53 T 30 arch -x86_64 /usr/bin/true
++ 00:58:53 perl -e 'alarm shift; exec @ARGV' 30 arch -x86_64 /usr/bin/true
+arch: posix_spawnp: /usr/bin/true: Bad CPU type in executable
++ 00:58:53 echo '取り外したあと 1'
+取り外したあと 1
+++ 00:58:53 uuidgen
++ 00:58:53 T 60 sudo sysadminctl -addUser standarduser -password B4AC706B-29BB-4EF1-B941-EFF5696DD4E8
++ 00:58:53 perl -e 'alarm shift; exec @ARGV' 60 sudo sysadminctl -addUser standarduser -password B4AC706B-29BB-4EF1-B941-EFF5696DD4E8
+2026-12-31 00:58:53.582 sysadminctl[1199:6282] ----------------------------
+2026-12-31 00:58:53.583 sysadminctl[1199:6282] No clear text password or interactive option was specified (adduser, change/reset password will not allow user to use FDE) !
+2026-12-31 00:58:53.583 sysadminctl[1199:6282] ----------------------------
+IOServiceMatchingfailed for: AppleM2ScalerParavirtDriver
+2026-12-31 00:58:54.032 sysadminctl[1199:6282] Creating user record…
+2026-12-31 00:58:54.718 sysadminctl[1199:6282] Assigning UID: 502 GID: 20
+2026-12-31 00:58:55.478 sysadminctl[1199:6282] Creating home directory at /Users/standarduser
++ 00:58:55 dseditgroup -o checkmember -m standarduser admin
+no standarduser is NOT a member of admin
++ 00:58:56 echo '== 一般の利用者'
+== 一般の利用者
++ 00:58:56 T 240 sudo -u standarduser -H sh -c 'id -un; cd; sudo -n true; softwareupdate --install-rosetta --agree-to-license < /dev/null'
++ 00:58:56 perl -e 'alarm shift; exec @ARGV' 240 sudo -u standarduser -H sh -c 'id -un; cd; sudo -n true; softwareupdate --install-rosetta --agree-to-license < /dev/null'
+standarduser
+sudo: a password is required
+2026-12-31 00:58:56.706 softwareupdate[1226:6427] Package Authoring Error: 142-54122: Package reference com.apple.pkg.RosettaUpdateAuto is missing installKBytes attribute
+By using the agreetolicense option, you are agreeing that you have run this tool with the license only option and have read and agreed to the terms.
+If you do not agree, press CTRL-C and cancel this process immediately.
+Installing: 0.0%Installing: 0.0%Installing: 100.0%Installing: 100.0%Installing: -1.0%Installing: 88.9%Installing: 88.9%Installing: 100.0%Install of Rosetta 2 finished successfully
++ 00:58:58 echo '終了コード 0'
+終了コード 0
++ 00:58:58 sleep 5
++ 00:59:03 T 30 arch -x86_64 /usr/bin/true
++ 00:59:03 perl -e 'alarm shift; exec @ARGV' 30 arch -x86_64 /usr/bin/true
++ 00:59:03 echo '用意したあと 0'
+用意したあと 0
++ 00:59:03 ls /Library/Apple/usr/libexec/oah
+debugserver
+libRosettaRuntime
+RosettaLinux
+runtime
+translate_tool
++ 00:59:03 pgrep -l oahd
+1242 oahd
++ 00:59:03 T 20 launchctl print system/com.apple.oahd
++ 00:59:03 grep -E 'path|program|state'
++ 00:59:03 perl -e 'alarm shift; exec @ARGV' 20 launchctl print system/com.apple.oahd
+	path = /System/Library/LaunchDaemons/com.apple.oahd.plist
+	state = running
+	program = /usr/libexec/rosetta/oahd
+	properties = inferred program | system service | exponential throttling | tle system
++ 00:59:03 exit 0
