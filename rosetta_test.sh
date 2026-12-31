@@ -13,7 +13,8 @@ sudo mv $OAH /Library/Apple/usr/libexec/oah_off; echo "取り外し $?"
 sudo pkgutil --forget com.apple.pkg.RosettaUpdateAuto
 ls -la /System/Library/LaunchDaemons/*oahd* /Library/Apple/System/Library/LaunchDaemons/ 2>&1; T 20 launchctl print system/com.apple.oahd | grep -E 'path|program|state'
 [ "$1" = bootout ] && T 30 sudo launchctl bootout system/com.apple.oahd
-sudo pkill -9 oahd; sudo mv /var/db/oah /var/db/oah_off
+[ "$1" = kill ] && sudo pkill -9 oahd
+sudo ls -la /var/db/oah | head -5
 T 30 arch -x86_64 /usr/bin/true; echo "取り外したあと $?"
 T 60 sudo sysadminctl -addUser standarduser -password "$(uuidgen)"; dseditgroup -o checkmember -m standarduser admin
 echo "== 一般の利用者"
